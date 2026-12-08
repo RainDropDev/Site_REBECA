@@ -185,6 +185,7 @@ a{
 
 .imagemDireita{
     width: 40%;
+    height: auto;
     border-radius: 30px;
     float: right;
 
