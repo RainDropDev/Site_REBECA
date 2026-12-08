@@ -8,7 +8,9 @@
 
 body{
     background: #F3F0EA;
-    
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
 }
 
 h1,h2,h3,h4{
@@ -60,7 +62,7 @@ a{
 .titulos{
     text-align: left;
     font-weight: bold;
-    margin-bottom: 5;
+    margin-bottom: 45px;
     
 }
 .linkRebeca{
@@ -93,6 +95,7 @@ a{
 .SobreNos{
     text-align: right;
     font-weight: bolder;
+    margin-bottom: 45px;
 }
 .SobreNosTexto{
     text-align: right;
@@ -108,12 +111,49 @@ a{
 .cardTitulo{
     margin-top: 3px;
     color: #23717C;
+    font-weight: bolder;
 }
 
 .card-body{
     background-color: #F3F0EA;
-    border: 5px solid #23717C;
-    border-radius: 15px;
+}
+
+.botoes{
+    background-color: #23717C;
+    color: #F3F0EA;
+    border-radius: 10px;
+    border: none;
+    padding: 5px;
+    padding-inline: 10px;
+    
+}
+
+.botoes:hover{
+    animation: mudarBotao 100ms;
+    background-color: #23727c00;
+    border: solid 2px #23717C;
+    font-weight: 800;
+    color: #23717C;
+
+}
+
+@keyframes mudarBotao {
+    0%{
+        background-color: #23717C;
+        color: #F3F0EA;
+        border-radius: 10px;
+        border: none;
+        border: solid 0px #23717C;
+        font-weight: 400;
+    }
+    100%{
+        background-color: #23727c00;
+        border: solid 2px #23717C;
+       
+        color: #23717C;
+        font-weight: 800;
+    }
+   
 }
 
 #carrosselContainer{
@@ -123,7 +163,7 @@ a{
 }
 
 #carrosselDepoimentos{
-    width: 80%;
+    width: 60%;
     background-color: #23717C;
     border-radius: 25px;
     color: #F3F0EA;
@@ -132,18 +172,30 @@ a{
     font-style: italic;
 }
 
-#quem-somos{
-    background-image: url("FotoRebecaEquipe (1).png");
-    background-size: auto 100%; /* X = automático (proporcional), Y = 100% da altura */
-    background-repeat: no-repeat;
-    background-position: left center; /* Alinha à direita, por exemplo */
+
+.imagemEsquerda{
+    float: left;
+    border-radius: 30px;
+    margin-bottom: 10px;
 }
 
-#vitrine{
-    background-image: url("book-library-with-open-textbook.png");
-    background-size: auto 100%; /* X = automático (proporcional), Y = 100% da altura */
-    background-repeat: no-repeat;
-    background-position: right center; /* Alinha à direita, por exemplo */
+.textoDireita{
+    width: 40%;
+}
+
+.imagemDireita{
+    width: 40%;
+    border-radius: 30px;
+    float: right;
+
+}
+
+
+.imagemDireitaVertical{
+    width: 30%;
+    border-radius: 30px;
+    float: right;
+
 }
 
 .REBECA_Contato{
