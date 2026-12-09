@@ -6,6 +6,15 @@
   src: url("SEGOEUIB.TTF") format('truetype');
 }
 
+.cabeçalhoLogo{
+    width: 13vw;
+    min-width: 130px;
+}
+.cabeçalho{
+    width: 15vw;
+    min-width: 150px;
+}
+
 body{
     background: #F3F0EA;
     font-family: "Poppins", sans-serif;
@@ -13,14 +22,17 @@ body{
     font-style: normal;
 }
 
-h1,h2,h3,h4{
+h1,h2,h3,h4,h5{
     font-family:'SEGOEUIB','Times New Roman', Times, serif;
 }
+
+
+
 
 hr {
   border: none;
   height: 6px;
-  width: 100vw;
+  width: 100%;
   padding: 0px;
   margin: 0px;
   opacity: 1;
@@ -204,4 +216,79 @@ a{
     border-radius: 30px;
     float: right;
 
+}
+
+
+@media screen and (max-width: 1000px) {
+
+    .fios2 {
+        display: none;
+
+    }
+
+    #carrosselDepoimentos{
+        width: 80%;
+        
+    }
+    .REBECA_Contato{
+        width: 30%;
+        float: left;
+    }
+}
+
+@media screen and (min-width: 801px) {
+    #imagemAntiga{
+        display: block;
+    }
+    #imagemNova{
+        display: none;
+    }
+}
+
+@media screen and (max-width: 800px) {
+    h1, .display-4 {
+        font-size: 2em;
+    }
+    
+    .imagemEsquerda{
+        float: none;
+        width: 90%;
+        justify-content: center;
+        margin-bottom: 50px;
+    }
+    .imagemDireita{
+        float: none;
+        width: 90%;
+        margin-bottom: 50px;
+    }
+    .textoDireita{
+        width: 100%;
+    }
+    .SobreNosTexto{
+        width: 80%;
+        
+    }
+
+    #carrosselDepoimentos{
+        width: 90%;
+        
+    }
+    #imagemAntiga{
+        display: none;
+    }
+    #imagemNova{
+        display: block;
+    }
+
+}
+
+@media screen and (max-width: 500px) {
+  h1, .display-4 {
+    font-size: 1.5em;
+  }
+
+#carrosselDepoimentos{
+    width: 100%;
+    
+}
 }
